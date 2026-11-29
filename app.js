@@ -29,6 +29,20 @@ function renderCard(title, heading, detail, sources) {
   return card;
 }
 
+function renderPresident(president) {
+  const card = renderCard("U.S. PRESIDENT", president.name, president.detail, president.sources);
+  const commentary = document.createElement("div");
+  commentary.className = "president-commentary";
+  const label = document.createElement("span");
+  label.className = "editorial-label";
+  label.textContent = "Editorial commentary";
+  const phrase = document.createElement("span");
+  phrase.textContent = "The Person Directly Responsible:";
+  commentary.append(label, phrase);
+  card.insertBefore(commentary, card.querySelector("h3"));
+  return card;
+}
+
 function renderWarNews(news) {
   const verified = news && news.headline && news.detail && Array.isArray(news.sources) &&
     news.sources.some(source => typeof source.url === "string" && source.url.startsWith("https://"));
@@ -64,7 +78,7 @@ function render(data) {
     /^(?:DEFCON\s*)?[1-5]$/i.test(String(data.defcon?.status || "").trim())
       ? renderCard("U.S. DEFCON", data.defcon.status, data.defcon.detail, data.defcon.sources)
       : renderWarNews(data.breaking_news),
-    renderCard("U.S. PRESIDENT", data.president.name, data.president.detail, data.president.sources),
+    renderPresident(data.president),
     renderCard("MARITIME THREAT", data.threat.level, data.threat.detail, data.threat.sources)
   );
   text("diplomacy-intro", data.diplomacy.intro);
