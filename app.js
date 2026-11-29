@@ -40,6 +40,15 @@ function renderPresident(president) {
   phrase.textContent = "The Person Directly Responsible:";
   commentary.append(label, phrase);
   card.insertBefore(commentary, card.querySelector("h3"));
+  const note = document.createElement("div");
+  note.className = "president-editorial-note";
+  const noteLabel = document.createElement("span");
+  noteLabel.className = "editorial-label";
+  noteLabel.textContent = "Editorial commentary";
+  const noteText = document.createElement("span");
+  noteText.textContent = "owned and paid for by Israel, All Rights Reserved.";
+  note.append(noteLabel, noteText);
+  card.append(note);
   return card;
 }
 

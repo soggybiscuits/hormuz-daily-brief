@@ -2,4 +2,6 @@
 
 .cards .war-news small{color:#9A3737}.cards .war-news h3{font-size:clamp(1.25rem,2.2vw,1.65rem);line-height:1.25}.cards .war-news{border-top:3px solid #A54B4B}
 
-.president-commentary{display:flex;flex-direction:column;gap:2px;margin-top:10px;font-size:.88rem;color:#9A3737;font-weight:600}.editorial-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600}.footer-commentary{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:14px;text-align:center;color:#D3D0C9}.footer-commentary span{font-size:.72rem}.footer-commentary .editorial-label{font-size:.62rem}
+.president-commentary{display:flex;flex-direction:column;gap:2px;margin-top:10px;font-size:.88rem;color:#9A3737;font-weight:600}.editorial-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+
+.president-editorial-note{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:9px;margin-top:12px;color:#626262;font-size:.75rem;line-height:1.35}.president-editorial-note .editorial-label{font-size:.62rem;color:#9A3737}
