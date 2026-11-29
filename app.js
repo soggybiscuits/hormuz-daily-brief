@@ -29,6 +29,19 @@ function renderCard(title, heading, detail, sources) {
   return card;
 }
 
+function renderWarNews(news) {
+  const verified = news && news.headline && news.detail && Array.isArray(news.sources) &&
+    news.sources.some(source => typeof source.url === "string" && source.url.startsWith("https://"));
+  const card = renderCard(
+    verified && news.is_breaking ? "BREAKING NEWS" : "LATEST WAR NEWS",
+    verified ? news.headline : "No verified new development",
+    verified ? news.detail : "No new conflict-related report could be verified for this edition.",
+    verified ? news.sources : []
+  );
+  card.classList.add("war-news");
+  return card;
+}
+
 function render(data) {
   const date = document.getElementById("edition-date");
   date.dateTime = data.edition_date;
@@ -49,7 +62,9 @@ function render(data) {
   const cards = document.getElementById("status-cards");
   cards.replaceChildren(
     renderCard("U.S. PRESIDENT", data.president.name, data.president.detail, data.president.sources),
-    renderCard("U.S. DEFCON", data.defcon.status, data.defcon.detail, data.defcon.sources),
+    /^(?:DEFCON\s*)?[1-5]$/i.test(String(data.defcon?.status || "").trim())
+      ? renderCard("U.S. DEFCON", data.defcon.status, data.defcon.detail, data.defcon.sources)
+      : renderWarNews(data.breaking_news),
     renderCard("MARITIME THREAT", data.threat.level, data.threat.detail, data.threat.sources)
   );
   text("diplomacy-intro", data.diplomacy.intro);

@@ -42,6 +42,9 @@ SCHEMA = {
         "defcon": {"type":"object", "additionalProperties":False, "properties":{
             "status":{"type":"string"},"detail":{"type":"string"},"sources":source_list()
         }, "required":["status","detail","sources"]},
+        "breaking_news": {"type":"object", "additionalProperties":False, "properties":{
+            "headline":{"type":"string"},"detail":{"type":"string"},"is_breaking":{"type":"boolean"},"sources":source_list()
+        }, "required":["headline","detail","is_breaking","sources"]},
         "threat": {"type":"object", "additionalProperties":False, "properties":{
             "level":{"type":"string"},"detail":{"type":"string"},"sources":source_list()
         }, "required":["level","detail","sources"]},
@@ -60,7 +63,7 @@ SCHEMA = {
             }}
         }, "required":["intro","measures"]}
     },
-    "required":["edition_date","passage","president","defcon","threat","diplomacy","trade"]
+    "required":["edition_date","passage","president","defcon","breaking_news","threat","diplomacy","trade"]
 }
 
 
@@ -92,7 +95,14 @@ def main() -> None:
             "Never invent events, dates, quotes, traffic counts, negotiations, tariffs, or citations. "
             "For each important claim, include direct HTTPS URLs and short publisher/date labels in sources. "
             "If a fact cannot be verified, say so plainly. Do not infer a DEFCON level; use Undisclosed unless "
-            "an authoritative public source explicitly confirms it. Separate reported facts from analysis. "
+            "an authoritative public source explicitly confirms it; if verified, return the numerical level as a single digit. "
+            "For breaking_news, independently find the latest significant verified development in the ongoing Iran-related conflict, "
+            "including directly related military, maritime, or diplomatic news. Provide a short headline, a concise factual detail "
+            "with an explicit event or publication date, and direct HTTPS source links. Mark is_breaking true only for a material "
+            "development reported in the preceding 24 hours; otherwise use false and the most recent verified update. "
+            "If none can be verified, use an empty sources list and is_breaking false. Do not recycle old news as breaking. "
+            "The president field is independent of DEFCON: verify the current U.S. president against an official source. "
+            "Separate reported facts from analysis. "
             "Keep each section concise and neutral. For passage, summarize whether transit is open, restricted, "
             "or unknown and distinguish official policy from observed ship movements. For diplomacy, summarize "
             "positions and whether an agreement is confirmed. For trade, list only current selected U.S. measures, "
@@ -117,10 +127,10 @@ def main() -> None:
     data = json.loads(response_text(payload))
     if data.get("edition_date") != today:
         raise RuntimeError(f"Refusing to publish unexpected edition date: {data.get('edition_date')!r}")
-    for field in ("passage", "president", "defcon", "threat", "diplomacy", "trade"):
+    for field in ("passage", "president", "defcon", "breaking_news", "threat", "diplomacy", "trade"):
         if not isinstance(data.get(field), dict):
             raise RuntimeError(f"Missing or invalid section: {field}")
-    for section in (data["passage"], data["president"], data["defcon"], data["threat"], data["diplomacy"]):
+    for section in (data["passage"], data["president"], data["defcon"], data["breaking_news"], data["threat"], data["diplomacy"]):
         for source in section.get("sources", []):
             if not source.get("url", "").startswith("https://"):
                 raise RuntimeError("Refusing to publish a source URL that is not HTTPS.")

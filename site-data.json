@@ -55,5 +55,16 @@
         ]
       }
     ]
+  },
+  "breaking_news": {
+    "headline": "Pakistan plans Saudi defense deployment",
+    "detail": "Pakistan has announced plans to deploy troops to Saudi Arabia to bolster defenses against Houthi missile and drone attacks. The deployment details, including troop numbers and duration, remain unspecified. This move follows a trilateral defense pact among Pakistan, Turkey, and Saudi Arabia, reaffirming mutual defense commitments. The agreement is defensive and not aimed at Iran.",
+    "is_breaking": true,
+    "sources": [
+      {
+        "label": "AP News, November 29, 2026",
+        "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a"
+      }
+    ]
   }
 }
