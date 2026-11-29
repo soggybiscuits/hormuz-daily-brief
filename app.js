@@ -61,10 +61,10 @@ function render(data) {
 
   const cards = document.getElementById("status-cards");
   cards.replaceChildren(
-    renderCard("U.S. PRESIDENT", data.president.name, data.president.detail, data.president.sources),
     /^(?:DEFCON\s*)?[1-5]$/i.test(String(data.defcon?.status || "").trim())
       ? renderCard("U.S. DEFCON", data.defcon.status, data.defcon.detail, data.defcon.sources)
       : renderWarNews(data.breaking_news),
+    renderCard("U.S. PRESIDENT", data.president.name, data.president.detail, data.president.sources),
     renderCard("MARITIME THREAT", data.threat.level, data.threat.detail, data.threat.sources)
   );
   text("diplomacy-intro", data.diplomacy.intro);
