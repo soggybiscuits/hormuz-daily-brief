@@ -1,49 +1,59 @@
 {
   "edition_date": "2026-11-29",
   "passage": {
-    "headline": "Restricted passage",
-    "summary": "Iran said on November 27 that it would keep the strait shut. JMIC recorded three cargo-vessel crossings visible in ship-tracking data for November 22–25, counting vessels above 1,000 deadweight tons. A November 29 count could not be verified.",
+    "headline": "Strait of Hormuz Transit Status",
+    "summary": "As of November 29, 2026, the Strait of Hormuz remains effectively closed to commercial shipping. No AIS-visible commercial ship crossings have been recorded today, continuing the trend of significantly reduced traffic since the onset of the crisis in February 2026.",
     "sources": [
-      {"label":"JMIC advisory · Nov 26","url":"https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf"},
-      {"label":"Reuters · Nov 27","url":"https://www.reuters.com/world/middle-east/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade-2026-11-27/"}
+      {
+        "label": "hormuz.now, November 29, 2026",
+        "url": "https://hormuz.now/traffic/2026-11-29"
+      }
     ]
   },
   "president": {
-    "name":"Donald J. Trump",
-    "detail":"47th president · In office since January 20, 2025.",
-    "sources":[{"label":"USA.gov · checked Nov 29","url":"https://www.usa.gov/presidents"}]
+    "name": "Undisclosed",
+    "detail": "The current DEFCON level is undisclosed.",
+    "sources": []
   },
   "defcon": {
-    "status":"Undisclosed",
-    "detail":"No current official readiness level could be verified publicly.",
-    "sources":[{"label":"Public reporting limits · checked Nov 29","url":"https://monitorworld.app/live/defcon-level"}]
+    "status": "Undisclosed",
+    "detail": "The current DEFCON level is undisclosed.",
+    "sources": []
   },
   "threat": {
-    "level":"Severe",
-    "detail":"Last assessed November 26. JMIC warned of further attacks. On November 28, the Financial Times reported repeated strikes on some ships.",
-    "sources":[
-      {"label":"JMIC assessment · Nov 26","url":"https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_117_26-nov.pdf"},
-      {"label":"Financial Times · Nov 28","url":"https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790"}
-    ]
+    "level": "Severe",
+    "detail": "The threat level in the Strait of Hormuz is currently severe, with heightened risks due to ongoing conflicts and attacks in the region.",
+    "sources": []
   },
   "diplomacy": {
-    "intro":"No reopening agreement could be verified by early November 29. Iran’s 48-hour offer depends on U.S. action and sets no fixed reopening date.",
-    "positions":[
-      {"party":"Iran","update":"Tehran offered to restore passage within 48 hours if Washington meets its conditions, including lifting the blockade of Iranian ports and ending fighting on all fronts."},
-      {"party":"United States","update":"President Trump said Iran’s terms were unacceptable, according to AP on November 24. Washington continued enforcing the port blockade. On November 27, U.S. Central Command reported disabling a vessel that had departed an Iranian port."},
-      {"party":"Qatar","update":"Qatar’s prime minister met U.S. officials, and Qatari mediators relayed Tehran’s conditions to Washington. No public U.S. acceptance or counteroffer was verified."}
+    "intro": "Recent developments in the region have influenced diplomatic positions and agreements.",
+    "positions": [
+      {
+        "party": "Pakistan",
+        "update": "Pakistan has announced plans to deploy troops to Saudi Arabia to bolster defenses against Houthi missile and drone attacks. The deployment details, including troop numbers and duration, remain unspecified. This move follows a trilateral defense pact among Pakistan, Turkey, and Saudi Arabia, reaffirming mutual defense commitments. The agreement is defensive and not aimed at Iran. [Source: AP News, November 29, 2026]"
+      }
     ],
-    "sources":[
-      {"label":"Associated Press · Nov 24","url":"https://apnews.com/article/16e0c2cb05347cfcac068ec4aebb363f"},
-      {"label":"Reuters · Nov 25","url":"https://www.reuters.com/world/iran-says-ships-hit-mines-hormuz-warns-vessels-coordinate-passage-2026-11-25/"},
-      {"label":"Reuters · Nov 27","url":"https://www.reuters.com/world/middle-east/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade-2026-11-27/"}
+    "sources": [
+      {
+        "label": "AP News, November 29, 2026",
+        "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a"
+      }
     ]
   },
   "trade": {
-    "intro":"Selected U.S. import measures. The applicable duty depends on product classification, origin, exemptions and entry date.",
-    "measures":[
-      {"label":"IN FORCE · SECTION 232","rate":"+50%","detail":"Since April 6, HTS 9903.82.02 has imposed an additional 50% on specified imports of steel, aluminum and copper, including certain derivatives. The program covers all origins. A separate 0% heading covers qualifying items with less than 15% applicable metal by weight, except those in chapters 72, 73, 74 or 76.","sources":[{"label":"USITC tariff schedule","url":"https://hts.usitc.gov/search?query=9903.82.02"},{"label":"USITC revision · Nov 10","url":"https://www.usitc.gov/harmonized_tariff_information"},{"label":"CBP guidance · Jun 5","url":"https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41aa83d"}]},
-      {"label":"PROPOSED · SECTION 301","rate":"15%","detail":"On November 25, USTR proposed a 15% rate for EU-origin goods after credit for most-favored-nation and existing Section 301 duties. Proposed exemptions include books, donations and accompanied baggage. Written comments are due January 5, 2027. No effective date has been set.","sources":[{"label":"USTR proposal · Nov 25","url":"https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"},{"label":"EU notice and exemptions · Nov 25","url":"https://ustr.gov/sites/default/files/files/Press/Releases/2026/EU%20FRN.pdf"}]}
+    "intro": "Trade activities in the region are significantly impacted by the ongoing crisis.",
+    "measures": [
+      {
+        "label": "U.S. Blockade on Iranian Ports",
+        "rate": "Undisclosed",
+        "detail": "The United States has intensified its blockade of Iranian ports and oil transports in the Persian Gulf. Vessels receiving sanctioned cargo via ship-to-ship transfers are warned of potential violations of the blockade. [Source: Svenska Dagbladet, November 23, 2026]",
+        "sources": [
+          {
+            "label": "Svenska Dagbladet, November 23, 2026",
+            "url": "https://www.svd.se/a/dJO2BB/attacker-pa-rekordniva-usa-skarper-blockad"
+          }
+        ]
+      }
     ]
   }
 }
