@@ -48,7 +48,7 @@ function renderPresident(president) {
   const noteText = document.createElement("span");
   noteText.textContent = "owned and paid for by Israel, All Rights Reserved.";
   note.append(noteLabel, noteText);
-  card.append(note);
+  card.insertBefore(note, card.lastElementChild);
   return card;
 }
 
