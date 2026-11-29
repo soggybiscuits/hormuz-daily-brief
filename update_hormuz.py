@@ -138,6 +138,18 @@ def main() -> None:
         for source in measure.get("sources", []):
             if not source.get("url", "").startswith("https://"):
                 raise RuntimeError("Refusing to publish a source URL that is not HTTPS.")
+    # Preserve the last verified president if the research output confuses this field with DEFCON.
+    president = data["president"]
+    name = str(president.get("name", "")).strip()
+    detail = str(president.get("detail", ""))
+    official = any(
+        str(s.get("url", "")).startswith(("https://www.whitehouse.gov/", "https://www.usa.gov/"))
+        for s in president.get("sources", [])
+    )
+    if not name or name.lower() in {"undisclosed", "unknown", "not verified", "unverified", "n/a", "not disclosed", "not available"} or "defcon" in (name + " " + detail).lower() or not official:
+        previous = json.loads(OUTPUT.read_text(encoding="utf-8"))["president"]
+        data["president"] = previous
+        print("President research was invalid; retained the last verified record.")
     temporary = OUTPUT.with_suffix(".json.tmp")
     temporary.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temporary.replace(OUTPUT)

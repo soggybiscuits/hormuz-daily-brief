@@ -11,9 +11,18 @@
     ]
   },
   "president": {
-    "name": "Undisclosed",
-    "detail": "The current DEFCON level is undisclosed.",
-    "sources": []
+    "name": "Donald J. Trump",
+    "detail": "47th president of the United States · In office since January 20, 2025.",
+    "sources": [
+      {
+        "label": "USA.gov · verified Nov 29, 2026",
+        "url": "https://www.usa.gov/presidents"
+      },
+      {
+        "label": "The White House",
+        "url": "https://www.whitehouse.gov/administration/donald-j-trump/"
+      }
+    ]
   },
   "defcon": {
     "status": "Undisclosed",
