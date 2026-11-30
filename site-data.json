@@ -1,12 +1,12 @@
 {
-  "edition_date": "2026-11-29",
+  "edition_date": "2026-11-30",
   "passage": {
     "headline": "Strait of Hormuz Transit Status",
-    "summary": "As of November 29, 2026, the Strait of Hormuz remains effectively closed to commercial shipping. No AIS-visible commercial ship crossings have been recorded today, continuing the trend of significantly reduced traffic since the onset of the crisis in February 2026.",
+    "summary": "As of November 30, 2026, the Strait of Hormuz remains open but under severe disruption. Commercial shipping transits are possible under U.S. coordination, but safe and dependable passage is not assured. On November 29, the Islamic Revolutionary Guard Corps (IRGC) claimed two oil tankers were struck by mines. AIS-visible commercial transits are approximately 4–5 per day, compared to the pre-crisis average of about 85. ([hormuzeye.com](https://hormuzeye.com/en/status?utm_source=openai))",
     "sources": [
       {
-        "label": "hormuz.now, November 29, 2026",
-        "url": "https://hormuz.now/traffic/2026-11-29"
+        "label": "HormuzEye, November 29, 2026",
+        "url": "https://hormuzeye.com/en/status"
       }
     ]
   },
@@ -26,53 +26,57 @@
   },
   "defcon": {
     "status": "Undisclosed",
-    "detail": "The current DEFCON level is undisclosed.",
+    "detail": "The current DEFCON level has not been publicly disclosed.",
     "sources": []
+  },
+  "breaking_news": {
+    "headline": "U.S. Military Strikes Iranian Drone Boat in Strait of Hormuz",
+    "detail": "On November 30, 2026, U.S. forces destroyed an Iranian Revolutionary Guard Corps drone boat in the Strait of Hormuz before it could deploy mines. The U.S. Central Command released footage of the strike, asserting that the vessel was neutralized prior to laying any mines. This action challenges previous claims by President Trump that the conflict was over and Iran's military defeated. ([thedailybeast.com](https://www.thedailybeast.com/trumps-victory-claim-blown-apart-in-dramatic-new-strike-on-iran-in-strait-of-hormuz?utm_source=openai))",
+    "is_breaking": true,
+    "sources": [
+      {
+        "label": "The Daily Beast, November 30, 2026",
+        "url": "https://www.thedailybeast.com/trumps-victory-claim-blown-apart-in-dramatic-new-strike-on-iran-in-strait-of-hormuz"
+      }
+    ]
   },
   "threat": {
     "level": "Severe",
-    "detail": "The threat level in the Strait of Hormuz is currently severe, with heightened risks due to ongoing conflicts and attacks in the region.",
+    "detail": "The threat level in the Strait of Hormuz remains severe, with heightened risks due to recent attacks on commercial vessels and ongoing military operations.",
     "sources": []
   },
   "diplomacy": {
-    "intro": "Recent developments in the region have influenced diplomatic positions and agreements.",
+    "intro": "Diplomatic efforts continue, but no operating agreement has materially reduced the IRGC threat or elevated insurance premiums.",
     "positions": [
       {
-        "party": "Pakistan",
-        "update": "Pakistan has announced plans to deploy troops to Saudi Arabia to bolster defenses against Houthi missile and drone attacks. The deployment details, including troop numbers and duration, remain unspecified. This move follows a trilateral defense pact among Pakistan, Turkey, and Saudi Arabia, reaffirming mutual defense commitments. The agreement is defensive and not aimed at Iran. [Source: AP News, November 29, 2026]"
+        "party": "United States",
+        "update": "The U.S. military has initiated operations to clear the Strait of Hormuz, including the destruction of Iranian mine-laying vessels. ([defensenews.com](https://www.defensenews.com/pentagon/2026/04/11/us-military-begins-clearing-strait-of-hormuz-trump-says/?utm_source=openai))"
+      },
+      {
+        "party": "Iran",
+        "update": "Iran has claimed responsibility for attacks on commercial vessels and has stated that it will not negotiate with the United States until certain conditions are met. ([apnews.com](https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5?utm_source=openai))"
       }
     ],
     "sources": [
       {
-        "label": "AP News, November 29, 2026",
-        "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a"
+        "label": "Defense News, April 11, 2026",
+        "url": "https://www.defensenews.com/pentagon/2026/04/11/us-military-begins-clearing-strait-of-hormuz-trump-says/"
       }
     ]
   },
   "trade": {
-    "intro": "Trade activities in the region are significantly impacted by the ongoing crisis.",
+    "intro": "Trade through the Strait of Hormuz is severely disrupted, with significantly reduced shipping traffic and increased operational risks.",
     "measures": [
       {
-        "label": "U.S. Blockade on Iranian Ports",
-        "rate": "Undisclosed",
-        "detail": "The United States has intensified its blockade of Iranian ports and oil transports in the Persian Gulf. Vessels receiving sanctioned cargo via ship-to-ship transfers are warned of potential violations of the blockade. [Source: Svenska Dagbladet, November 23, 2026]",
+        "label": "U.S. Military Operations",
+        "rate": "Ongoing",
+        "detail": "The U.S. military has initiated operations to clear the Strait of Hormuz, including the destruction of Iranian mine-laying vessels. ([defensenews.com](https://www.defensenews.com/pentagon/2026/04/11/us-military-begins-clearing-strait-of-hormuz-trump-says/?utm_source=openai))",
         "sources": [
           {
-            "label": "Svenska Dagbladet, November 23, 2026",
-            "url": "https://www.svd.se/a/dJO2BB/attacker-pa-rekordniva-usa-skarper-blockad"
+            "label": "Defense News, April 11, 2026",
+            "url": "https://www.defensenews.com/pentagon/2026/04/11/us-military-begins-clearing-strait-of-hormuz-trump-says/"
           }
         ]
-      }
-    ]
-  },
-  "breaking_news": {
-    "headline": "Pakistan plans Saudi defense deployment",
-    "detail": "Pakistan has announced plans to deploy troops to Saudi Arabia to bolster defenses against Houthi missile and drone attacks. The deployment details, including troop numbers and duration, remain unspecified. This move follows a trilateral defense pact among Pakistan, Turkey, and Saudi Arabia, reaffirming mutual defense commitments. The agreement is defensive and not aimed at Iran.",
-    "is_breaking": true,
-    "sources": [
-      {
-        "label": "AP News, November 29, 2026",
-        "url": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a"
       }
     ]
   }
