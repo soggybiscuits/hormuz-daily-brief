@@ -1,12 +1,12 @@
 {
-  "edition_date": "2026-11-30",
+  "edition_date": "2026-12-02",
   "passage": {
     "headline": "Strait of Hormuz Transit Status",
-    "summary": "As of November 30, 2026, the Strait of Hormuz remains open but under severe disruption. Commercial shipping transits are possible under U.S. coordination, but safe and dependable passage is not assured. On November 29, the Islamic Revolutionary Guard Corps (IRGC) claimed two oil tankers were struck by mines. AIS-visible commercial transits are approximately 4–5 per day, compared to the pre-crisis average of about 85. ([hormuzeye.com](https://hormuzeye.com/en/status?utm_source=openai))",
+    "summary": "As of December 2, 2026, the Strait of Hormuz remains effectively closed to commercial shipping. No AIS-visible commercial ships have crossed the strait today, and the seven-day average of crossings is approximately 6 per day, about 7% of the pre-crisis baseline of 84.8 per day. The official threat level is severe, with Iran requiring transit permits and claiming control over the strait. ([hormuz.now](https://hormuz.now/?utm_source=openai))",
     "sources": [
       {
-        "label": "HormuzEye, November 29, 2026",
-        "url": "https://hormuzeye.com/en/status"
+        "label": "hormuz.now",
+        "url": "https://hormuz.now/"
       }
     ]
   },
@@ -30,51 +30,56 @@
     "sources": []
   },
   "breaking_news": {
-    "headline": "U.S. Military Strikes Iranian Drone Boat in Strait of Hormuz",
-    "detail": "On November 30, 2026, U.S. forces destroyed an Iranian Revolutionary Guard Corps drone boat in the Strait of Hormuz before it could deploy mines. The U.S. Central Command released footage of the strike, asserting that the vessel was neutralized prior to laying any mines. This action challenges previous claims by President Trump that the conflict was over and Iran's military defeated. ([thedailybeast.com](https://www.thedailybeast.com/trumps-victory-claim-blown-apart-in-dramatic-new-strike-on-iran-in-strait-of-hormuz?utm_source=openai))",
+    "headline": "Iranian Drone Attack in Kuwait",
+    "detail": "A U.S. Army investigation has determined that an Iranian jet-powered Shahed drone evaded defense systems and struck a U.S. outpost at Port Shuaiba, Kuwait, on March 1, 2026, resulting in six U.S. soldiers killed and dozens wounded. ([apnews.com](https://apnews.com/article/ee2b263896389537ceccc015d38b05e9?utm_source=openai))",
     "is_breaking": true,
     "sources": [
       {
-        "label": "The Daily Beast, November 30, 2026",
-        "url": "https://www.thedailybeast.com/trumps-victory-claim-blown-apart-in-dramatic-new-strike-on-iran-in-strait-of-hormuz"
+        "label": "AP News",
+        "url": "https://apnews.com/article/ee2b263896389537ceccc015d38b05e9"
       }
     ]
   },
   "threat": {
     "level": "Severe",
-    "detail": "The threat level in the Strait of Hormuz remains severe, with heightened risks due to recent attacks on commercial vessels and ongoing military operations.",
-    "sources": []
+    "detail": "Iran has intensified attacks on ships and is blacklisting vessels using the U.S.-protected lane, including tugboats that assist damaged ships. Analysts warn that current shipping and pipeline workarounds cannot last and remain vulnerable to escalation. ([apnews.com](https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481?utm_source=openai))",
+    "sources": [
+      {
+        "label": "AP News",
+        "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481"
+      }
+    ]
   },
   "diplomacy": {
-    "intro": "Diplomatic efforts continue, but no operating agreement has materially reduced the IRGC threat or elevated insurance premiums.",
+    "intro": "Diplomatic efforts to reopen the Strait of Hormuz have been ongoing, with Iran offering a two-day reopening if the United States meets its conditions.",
     "positions": [
       {
-        "party": "United States",
-        "update": "The U.S. military has initiated operations to clear the Strait of Hormuz, including the destruction of Iranian mine-laying vessels. ([defensenews.com](https://www.defensenews.com/pentagon/2026/04/11/us-military-begins-clearing-strait-of-hormuz-trump-says/?utm_source=openai))"
+        "party": "Iran",
+        "update": "Offered a two-day reopening of the strait, contingent upon U.S. acceptance of unspecified conditions."
       },
       {
-        "party": "Iran",
-        "update": "Iran has claimed responsibility for attacks on commercial vessels and has stated that it will not negotiate with the United States until certain conditions are met. ([apnews.com](https://apnews.com/article/ba01cb036a849ba69873da5000ee08d5?utm_source=openai))"
+        "party": "United States",
+        "update": "No official response reported; no agreement has been reached."
       }
     ],
     "sources": [
       {
-        "label": "Defense News, April 11, 2026",
-        "url": "https://www.defensenews.com/pentagon/2026/04/11/us-military-begins-clearing-strait-of-hormuz-trump-says/"
+        "label": "Straits Live",
+        "url": "https://straits.live/briefs/2026-12-02"
       }
     ]
   },
   "trade": {
-    "intro": "Trade through the Strait of Hormuz is severely disrupted, with significantly reduced shipping traffic and increased operational risks.",
+    "intro": "Oil exports from the Middle East have been significantly impacted by the closure of the Strait of Hormuz.",
     "measures": [
       {
-        "label": "U.S. Military Operations",
-        "rate": "Ongoing",
-        "detail": "The U.S. military has initiated operations to clear the Strait of Hormuz, including the destruction of Iranian mine-laying vessels. ([defensenews.com](https://www.defensenews.com/pentagon/2026/04/11/us-military-begins-clearing-strait-of-hormuz-trump-says/?utm_source=openai))",
+        "label": "Oil Export Reduction",
+        "rate": "~80%",
+        "detail": "November exports averaged about 13 million barrels per day, roughly 80% of pre-crisis levels.",
         "sources": [
           {
-            "label": "Defense News, April 11, 2026",
-            "url": "https://www.defensenews.com/pentagon/2026/04/11/us-military-begins-clearing-strait-of-hormuz-trump-says/"
+            "label": "AP News",
+            "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481"
           }
         ]
       }
