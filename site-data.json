@@ -1,8 +1,8 @@
 {
-  "edition_date": "2026-12-02",
+  "edition_date": "2026-12-03",
   "passage": {
     "headline": "Strait of Hormuz Transit Status",
-    "summary": "As of December 2, 2026, the Strait of Hormuz remains effectively closed to commercial shipping. No AIS-visible commercial ships have crossed the strait today, and the seven-day average of crossings is approximately 6 per day, about 7% of the pre-crisis baseline of 84.8 per day. The official threat level is severe, with Iran requiring transit permits and claiming control over the strait. ([hormuz.now](https://hormuz.now/?utm_source=openai))",
+    "summary": "As of December 3, 2026, the Strait of Hormuz remains closed to commercial shipping, with transit counts at approximately 7% of normal levels. The U.S. Navy coordinates crossings, while Iran asserts control and requires transit permits. The official threat level is severe. ([hormuz.now](https://hormuz.now/?utm_source=openai))",
     "sources": [
       {
         "label": "hormuz.now",
@@ -26,63 +26,37 @@
   },
   "defcon": {
     "status": "Undisclosed",
-    "detail": "The current DEFCON level has not been publicly disclosed.",
+    "detail": "The current DEFCON level is not publicly disclosed.",
     "sources": []
   },
   "breaking_news": {
-    "headline": "Iranian Drone Attack in Kuwait",
-    "detail": "A U.S. Army investigation has determined that an Iranian jet-powered Shahed drone evaded defense systems and struck a U.S. outpost at Port Shuaiba, Kuwait, on March 1, 2026, resulting in six U.S. soldiers killed and dozens wounded. ([apnews.com](https://apnews.com/article/ee2b263896389537ceccc015d38b05e9?utm_source=openai))",
+    "headline": "U.S. Navy Disables Ship Attempting to Breach Iranian Blockade",
+    "detail": "On November 28, 2026, the U.S. Navy disabled the Palau-flagged merchant ship Pacific Archer in the Gulf of Oman after it left Bandar Abbas and attempted to breach the U.S. blockade of Iranian ports. A U.S. aircraft fired precision munitions at the ship’s stern, disabling its propulsion; the civilian crew was unharmed. This incident marks at least the 15th disclosed ship disabled since the blockade began in spring 2026. ([apnews.com](https://apnews.com/article/800620518a351282f098faa9381b3375?utm_source=openai))",
     "is_breaking": true,
     "sources": [
       {
         "label": "AP News",
-        "url": "https://apnews.com/article/ee2b263896389537ceccc015d38b05e9"
+        "url": "https://apnews.com/article/800620518a351282f098faa9381b3375"
       }
     ]
   },
   "threat": {
     "level": "Severe",
-    "detail": "Iran has intensified attacks on ships and is blacklisting vessels using the U.S.-protected lane, including tugboats that assist damaged ships. Analysts warn that current shipping and pipeline workarounds cannot last and remain vulnerable to escalation. ([apnews.com](https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481?utm_source=openai))",
+    "detail": "The Strait of Hormuz remains closed to commercial shipping, with transit counts at approximately 7% of normal levels. The U.S. Navy coordinates crossings, while Iran asserts control and requires transit permits. The official threat level is severe. ([hormuz.now](https://hormuz.now/?utm_source=openai))",
     "sources": [
       {
-        "label": "AP News",
-        "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481"
+        "label": "hormuz.now",
+        "url": "https://hormuz.now/"
       }
     ]
   },
   "diplomacy": {
-    "intro": "Diplomatic efforts to reopen the Strait of Hormuz have been ongoing, with Iran offering a two-day reopening if the United States meets its conditions.",
-    "positions": [
-      {
-        "party": "Iran",
-        "update": "Offered a two-day reopening of the strait, contingent upon U.S. acceptance of unspecified conditions."
-      },
-      {
-        "party": "United States",
-        "update": "No official response reported; no agreement has been reached."
-      }
-    ],
-    "sources": [
-      {
-        "label": "Straits Live",
-        "url": "https://straits.live/briefs/2026-12-02"
-      }
-    ]
+    "intro": "As of December 3, 2026, there are no new developments in diplomatic relations concerning the Strait of Hormuz.",
+    "positions": [],
+    "sources": []
   },
   "trade": {
-    "intro": "Oil exports from the Middle East have been significantly impacted by the closure of the Strait of Hormuz.",
-    "measures": [
-      {
-        "label": "Oil Export Reduction",
-        "rate": "~80%",
-        "detail": "November exports averaged about 13 million barrels per day, roughly 80% of pre-crisis levels.",
-        "sources": [
-          {
-            "label": "AP News",
-            "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481"
-          }
-        ]
-      }
-    ]
+    "intro": "As of December 3, 2026, there are no new trade measures affecting the Strait of Hormuz.",
+    "measures": []
   }
 }
